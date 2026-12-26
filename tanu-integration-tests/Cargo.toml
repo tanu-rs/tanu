@@ -36,7 +36,7 @@ tokio-stream = { version = "0.1", features = ["net"] }
 tonic = { version = "0.14.2", features = ["transport"] }
 tonic-prost = "0.14.2"
 tracing = { workspace = true }
-url = { version = "2", features = ["serde"] }
+url = { version = "2.5.9", features = ["serde"] }
 
 [build-dependencies]
 protoc-bin-vendored = "3"
