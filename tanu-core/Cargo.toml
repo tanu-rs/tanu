@@ -14,9 +14,9 @@ categories = ["development-tools"]
 anyhow = { workspace = true }
 async-trait = { workspace = true }
 backon = "1.4"
-chrono = "0.4"
+chrono = "0.4.46"
 console = { version = "0.15" }
-cookie = { version = "0.18", optional = true }
+cookie = { version = "0.18.3", optional = true }
 dotenvy = { workspace = true }
 eyre = { workspace = true }
 futures = { workspace = true }
@@ -41,7 +41,7 @@ base64 = "0.22"
 serde_urlencoded = "0.7"
 flate2 = "1.1"
 brotli-decompressor = "5"
-zstd = "0.14.2"
+zstd = "0.14.6"
 serde = { workspace = true }
 serde_json = "1"
 strum = { workspace = true }
@@ -51,7 +51,7 @@ tokio = { workspace = true }
 toml = "0.8"
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
-url = "2"
+url = "2.5.9"
 
 # gRPC support (optional)
 tonic = { workspace = true, optional = true }
